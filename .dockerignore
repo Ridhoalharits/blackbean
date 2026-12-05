@@ -1,0 +1,3 @@
+# Files Docker should NOT copy into the image (they are big or get rebuilt anyway)
+node_modules
+dist
