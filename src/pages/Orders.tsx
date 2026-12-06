@@ -210,7 +210,6 @@ export default function Orders() {
                       aria-label="Select all"
                     />
                   </TableHead>
-                  <TableHead>#</TableHead>
                   <TableHead>Customer</TableHead>
                   <TableHead>Drink</TableHead>
                   <TableHead className="text-right">Total</TableHead>
@@ -222,7 +221,7 @@ export default function Orders() {
               <TableBody>
                 {loading || orders.length === 0 ? (
                   <TableRow>
-                    <TableCell colSpan={8} className="h-24 text-center text-muted-foreground">
+                    <TableCell colSpan={7} className="h-24 text-center text-muted-foreground">
                       {loading ? "Loading orders…" : "No orders yet."}
                     </TableCell>
                   </TableRow>
@@ -239,7 +238,6 @@ export default function Orders() {
                             aria-label={`Select order ${order.order_id}`}
                           />
                         </TableCell>
-                        <TableCell className="text-muted-foreground">{order.order_id}</TableCell>
                         <TableCell className="font-medium">{order.customer}</TableCell>
                         <TableCell>
                           {order.drink}
